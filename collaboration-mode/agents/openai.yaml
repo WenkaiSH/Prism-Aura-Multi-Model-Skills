@@ -1,0 +1,6 @@
+interface:
+  display_name: "协作模式"
+  short_description: "显式启用本机多模型分工，按模块派单、验收交付并统计用量"
+  default_prompt: "请使用 $collaboration-mode 完成这项任务并汇报实际分工和用量。"
+policy:
+  allow_implicit_invocation: false
